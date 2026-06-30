@@ -1,0 +1,47 @@
+﻿Extracting text from c:\Users\Akshith Srinivas\small-chunk-pdf\pdf-content\Chapter 2_2.pdf...
+Extracting text from c:\Users\Akshith Srinivas\small-chunk-pdf\pdf-content\Chapter 3_1.pdf...
+Extracting text from c:\Users\Akshith Srinivas\small-chunk-pdf\pdf-content\Chapter 5_2.pdf...
+Extracting text from c:\Users\Akshith Srinivas\small-chunk-pdf\pdf-content\Chapter 6_1.pdf...
+Extracting text from c:\Users\Akshith Srinivas\small-chunk-pdf\pdf-content\Chapter 7_5.pdf...
+
+FINAL REPORT:
+--- Validating Chapter 2_2.jsonl ---
+Total entries (lines): 18
+Valid JSON entries: 18
+Exact match count: 13
+Partial match count: 5
+Total entries with matching text: 18 (100.00%)
+Quality: GOOD
+
+--- Validating Chapter 3_1.jsonl ---
+Total entries (lines): 18
+Valid JSON entries: 18
+Exact match count: 7
+Partial match count: 11
+Total entries with matching text: 18 (100.00%)
+Quality: GOOD
+
+--- Validating Chapter 5_2.jsonl ---
+Total entries (lines): 8
+Valid JSON entries: 8
+Exact match count: 4
+Partial match count: 4
+Total entries with matching text: 8 (100.00%)
+Quality: GOOD
+
+--- Validating Chapter 6_1.jsonl ---
+Total entries (lines): 17
+Valid JSON entries: 17
+Exact match count: 6
+Partial match count: 10
+Total entries with matching text: 16 (94.12%)
+Quality: GOOD
+
+--- Validating Chapter 7_5.jsonl ---
+Total entries (lines): 11
+Valid JSON entries: 11
+Exact match count: 5
+Partial match count: 6
+Total entries with matching text: 11 (100.00%)
+Quality: GOOD
+
